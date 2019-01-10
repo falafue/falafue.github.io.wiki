@@ -1,0 +1,3 @@
+Welcome to the falafue/doc wiki!
+
+Hier können wir ein paar Anleitungen veröffentlichen...
